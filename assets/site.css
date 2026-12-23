@@ -1,0 +1,69 @@
+/* The look comes from a full day at the plant: orange sun, gray diesel, dark blue night. */
+@font-face { font-family: "Saira"; src: url("saira.woff2") format("woff2"); font-weight: 100 900; font-stretch: 50% 125%; font-display: swap; }
+:root {
+  --font: "Saira", system-ui, sans-serif;
+  --sun: #ff7a1a;
+  --diesel: #8b9198;
+  --night: #16264d;
+  --page: #fff;
+  --ink: #1b1d22;
+  --soft: #585d66;
+  --rule: #d9dce1;
+  --focus: #16264d;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 1.125rem/1.6 var(--font); }
+.wrap { width: min(70rem, 100% - 2.5rem); margin-inline: auto; }
+.measure { max-width: 42rem; }
+.measure + .measure { margin-top: 1rem; }
+h1, h2, h3, p, figure, dl, dd, ol, ul { margin: 0; padding: 0; }
+a { color: inherit; text-underline-offset: .18em; }
+img { display: block; width: 100%; height: auto; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 5; padding: .6rem 1rem; background: var(--ink); color: #fff; }
+.skip-link:focus { top: 1rem; }
+.nav { display: flex; flex-wrap: wrap; gap: .2rem 1.6rem; }
+.nav a { padding-block: .4rem; font-weight: 650; text-decoration: none; }
+.nav a:hover { text-decoration: underline; text-decoration-thickness: 3px; }
+.actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+.btn { display: inline-flex; align-items: center; min-height: 3rem; padding: .5rem 1.2rem; border: 2px solid currentColor; font-weight: 700; line-height: 1.2; text-decoration: none; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+h1, h2 { font-stretch: 75%; text-wrap: balance; }
+h1 { font-weight: 800; font-size: clamp(6rem, 27vw, 21rem); line-height: .78; letter-spacing: -.03em; margin-left: -.04em; }
+h2 { font-weight: 750; font-size: clamp(2.3rem, 5.4vw, 4rem); line-height: 1.02; letter-spacing: -.01em; margin-bottom: 1.4rem; }
+h3 { font-weight: 700; font-size: 1.3rem; line-height: 1.3; }
+.sun { background: var(--sun); }
+header.sun { padding-block: 1.4rem 3rem; }
+header .nav { margin-bottom: clamp(2.5rem, 6vw, 4.5rem); }
+.intro { max-width: 44rem; margin-top: 2.6rem; font-weight: 500; font-size: 1.35rem; line-height: 1.45; }
+footer.sun { padding-block: 2rem; font-weight: 500; }
+
+main > section { padding-block: 4.2rem; }
+main > section + section { border-top: 2px solid var(--rule); }
+.lead { max-width: 46rem; font-size: 1.3rem; line-height: 1.5; margin-bottom: 1.6rem; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 3.5rem; }
+.fine { color: var(--soft); font-size: 1rem; }
+
+/* Widths follow the design: 8 h of sun, 6.38 h of generator, 9.62 h of battery */
+.daytitle { margin-top: 3rem; }
+.day { list-style: none; display: grid; grid-template-columns: 8fr 6.38fr 9.62fr; margin-block: .9rem .8rem; }
+.day li { padding: 1.1rem 1.2rem 3.4rem; line-height: 1.35; }
+.day b { display: block; font-size: 1.5rem; }
+.solar { background: var(--sun); }
+.diesel { background: var(--diesel); }
+.battery { background: var(--night); color: #fff; }
+
+.tiers { list-style: none; margin-top: 2rem; }
+.tiers li { display: grid; grid-template-columns: 1fr 1.2fr 8rem; gap: .2rem 2rem; align-items: baseline; padding-block: 1.1rem; border-top: 2px solid var(--rule); }
+.kw { font-weight: 700; font-size: 1.4rem; text-align: right; font-variant-numeric: tabular-nums; }
+.found { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem 3rem; margin-block: .5rem 2.8rem; }
+.found dt { font-stretch: 75%; font-weight: 800; font-size: clamp(3.4rem, 7vw, 5rem); line-height: 1; }
+.covered { margin: 2.6rem 0 .3rem; }
+@media (max-width: 46rem) {
+  .two, .day, .tiers li, .found { grid-template-columns: 1fr; }
+  .day li { padding-bottom: 1.1rem; }
+  .day .solar { min-height: 8rem; } .day .diesel { min-height: 6.4rem; } .day .battery { min-height: 9.6rem; }
+  .kw { text-align: left; }
+}

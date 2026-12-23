@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moaiad | Electrical Engineer, Solar and Hybrid Power</title>
+  <meta name="description" content="Moaiad, electrical engineer: hybrid solar, battery and diesel power for an off-grid factory in Sudan.">
+  <meta name="theme-color" content="#ff7a1a">
+  <link rel="canonical" href="https://moaiad.void018.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Moaiad | Electrical Engineer">
+  <meta property="og:description" content="Powering an off-grid factory from sun, batteries and as little diesel as possible.">
+  <meta property="og:url" content="https://moaiad.void018.com/">
+  <meta property="og:image" content="https://moaiad.void018.com/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Moaiad, electrical engineer, solar and hybrid power">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/saira.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#project">Skip to the project</a>
+
+  <header class="sun">
+    <div class="wrap">
+      <nav class="nav" aria-label="Main">
+        <a href="#project">Project</a>
+        <a href="#priorities">Priorities</a>
+        <a href="#results">Results</a>
+      </nav>
+      <h1>Moaiad</h1>
+      <p class="intro">I studied electrical and electronics engineering at the University of Khartoum. For my graduation project, I helped design a power system for a factory that has no grid.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="project" class="wrap">
+      <h2>The hard part is the night</h2>
+      <p class="lead"><b>Design of a Hybrid System for Powering a Meat Processing Facility.</b> Graduation project with Abdullah Mubarak, 2026.</p>
+      <div class="two">
+        <p>The plant is in Sudan, off the grid, and runs on diesel generators day and night. Production happens in daylight, but the cold rooms can't stop, so more than half of its energy is used after dark.</p>
+        <p>That's why solar panels alone can't replace the generators. We designed a system where panels carry the day and charge a large battery, and one generator covers only part of the night.</p>
+      </div>
+
+      <h3 class="daytitle">What powers the plant over 24 hours</h3>
+      <ol class="day">
+        <li class="solar"><b>Solar</b> <span>8:00 to 16:00</span></li>
+        <li class="diesel"><b>Generator</b> <span>about 6.4 hours</span></li>
+        <li class="battery"><b>Battery</b> <span>about 9.6 hours, until morning</span></li>
+      </ol>
+      <p class="fine">Simplified from our design. The battery also helps at the start and end of the solar day, and the generator helps charge it.</p>
+    </section>
+
+    <section id="priorities" class="wrap">
+      <h2>If power runs short, what goes off first?</h2>
+      <p class="measure">We sorted the plant's equipment into three groups. When the battery gets low, the controller switches off the least important group first, and the cold rooms stay on.</p>
+      <ol class="tiers">
+        <li><h3>Stays on</h3><p>Refrigeration, fire pump and offices</p><p class="kw">1,926 kW</p></li>
+        <li><h3>Off when the battery drops below 20%</h3><p>Production lines, water treatment, wells and lighting</p><p class="kw">1,473 kW</p></li>
+        <li><h3>Off when the battery drops below 30%</h3><p>Lifts, fast doors, street lights and irrigation</p><p class="kw">1,200 kW</p></li>
+      </ol>
+    </section>
+
+    <section id="results" class="wrap">
+      <h2>What we found</h2>
+      <dl class="found">
+        <div><dt>82%</dt><dd>less spent on fuel than running on diesel alone</dd></div>
+        <div><dt>68.5%</dt><dd>lower cost for each unit of energy over 25 years</dd></div>
+        <div><dt>2.9 years</dt><dd>to earn back the extra cost of building it</dd></div>
+      </dl>
+      <div class="two">
+        <p><b>The weak point is the single generator.</b> We left out a spare to keep the cost down, so if it fails at night there is nothing behind it. The design meets our 99% target for energy delivered, but not the usual limit for hours of outage. Our first recommendation is to add a standby generator.</p>
+        <p><b>It's a design, not a built system.</b> We sized it by calculation from the plant's equipment lists, 25 years of NASA sunlight data and international prices. The next step is to measure the plant's real load for a year.</p>
+      </div>
+      <h3 class="covered">What the project covered</h3>
+      <p class="measure">Load analysis, solar resource, sizing of panels, inverters, batteries and generators to IEC and ISO standards, control and load shedding, cost and payback, and reliability.</p>
+    </section>
+  </main>
+
+  <footer class="sun">
+    <div class="wrap"><p>Part of <a href="https://void018.com/">VOID</a>, a Sudanese creative tech team.</p></div>
+  </footer>
+</body>
+</html>
